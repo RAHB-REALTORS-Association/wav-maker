@@ -250,3 +250,8 @@ docker-compose logs -f
 ## 📄 License
 
 MIT License – see the [LICENSE](LICENSE) file 📘
+
+
+## Contributing and security
+
+See the [contribution guide](.github/CONTRIBUTING.md), [code of conduct](.github/CODE_OF_CONDUCT.md), and [security policy](.github/SECURITY.md). Use issues for bugs and feature requests; report vulnerabilities privately.
